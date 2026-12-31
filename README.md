@@ -1,32 +1,31 @@
-# Yılın Neredesin? ⏳
-> Zamanın neresindeyiz? Yılın geçen/kalan yüzdesini canlı takip eden minimal bir kronometre.
+# Where Are We in the Year?
 
-[![Live](https://img.shields.io/badge/live-Netlify-green)](https://yilin-neredesin.netlify.app)
+A lightweight live year-progress tracker that visualizes how much of the current year has elapsed and how much remains.
 
-## ✨ Özellikler
-- 📊 **Yıl Yüzdesi**: Geçen ve kalan yıl dilimini anlık görselleştirme
-- ⏱️ **Çoklu Birim**: Hafta, gün, saat, saniye cinsinden alternatif görünümler
-- 🎄 **Yılbaşı Sayacı**: Yeni yıla kalan süreyi geri sayım moduyla takip
-- 🌗 **Akıllı Tema**: Yerel saate göre otomatik gece/gündüz modu geçişi
-- ⚡ **Saf Teknoloji**: Bağımlılık sıfır, sadece HTML/CSS/JS ile 5KB altı boyut
+[![Live](https://img.shields.io/badge/live-Netlify-00C7B7?logo=netlify&logoColor=white)](https://yilin-neredesin.netlify.app)
 
-## 🛠 Teknolojiler
-- **HTML5** — Anlamsal yapı
-- **CSS3** — CSS Variables, Grid/Flex, Media Queries (prefers-color-scheme)
-- **Vanilla JavaScript (ES6+)** — `Intl.DateTimeFormat`, `requestAnimationFrame`, modüler yapı
+## Features
 
-## 🚀 Kurulum
-```bash
-# Depoyu klonla
-git clone https://github.com/kullanici-adi/yilin-neredesin.git
-cd yilin-neredesin
+- Live year progress visualization.
+- Alternative time views in weeks, days, hours, and seconds.
+- New Year countdown mode.
+- Automatic light/dark theme based on local time.
+- Lightweight implementation using plain HTML, CSS, and JavaScript.
 
-# Doğrudan aç (sunucu gerekmez)
-open index.html   # macOS
-start index.html  # Windows
-xdg-open index.html # Linux
-```
-> Herhangi bir build aracı, paket yöneticisi veya yerel sunucu **gerekmez**. `index.html` tarayıcıda çalışır.
+## Technology
 
-## 📄 Lisans
-MIT Lisansı — Detaylar için [`LICENSE`](LICENSE) dosyasına bakın.
+- **HTML5:** Semantic page structure.
+- **CSS3:** CSS variables, Grid, Flexbox, and media queries.
+- **JavaScript (ES6+):** Date/time calculations, `Intl.DateTimeFormat`, and animation updates.
+
+## Run locally
+
+No build tool, package manager, or local server is required. Open `index.html` in a modern browser.
+
+## Live application
+
+[https://yilin-neredesin.netlify.app](https://yilin-neredesin.netlify.app)
+
+## License
+
+MIT. See [LICENSE](LICENSE).
