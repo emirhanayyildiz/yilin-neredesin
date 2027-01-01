@@ -55,7 +55,7 @@ async function fetchYearInfo() {
       els.progressDetail.textContent = data.extract.slice(0, 180) + '…';
       els.progressDetail.style.cursor = 'pointer';
       els.progressDetail.title = 'Tam makale için tıkla';
-      els.progressDetail.onclick = () => window.open(els.yearLink.href, '_blank');
+      els.progressDetail.onclick = () => window.open(els.yearLink.href, '_blank', 'noopener,noreferrer');
     }
   } catch (err) {
     console.debug('Wiki fetch failed:', err.message);
